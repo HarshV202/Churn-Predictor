@@ -2,7 +2,7 @@
  
 An end-to-end churn prediction project on the IBM Telco dataset: data cleaning, EDA, model comparison, a cost-based decision threshold, model explanations, and a deployed Streamlit app.
  
-**Live app:** `<paste your streamlit.app link here>`
+**Live app:** `https://userchurnpredictor.streamlit.app/`
 
  
 ## Business problem
